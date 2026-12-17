@@ -1,0 +1,27 @@
+﻿# Local environment
+.venv/
+__pycache__/
+*.pyc
+
+# Sensitive configuration
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Dataset and generated model
+*.csv
+*.joblib
+*.pkl
+
+# Local threat intelligence
+openphish_feed.txt
+
+# Reports
+*_report.json
+
+# Backup files
+app_backup.py
+app_before_*.py
+app_multifunction_backup.py
+sif_v2.py
+sif_v3.py

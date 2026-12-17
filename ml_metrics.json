@@ -1,0 +1,27 @@
+{
+  "Legitimate": {
+    "precision": 0.9887445887445887,
+    "recall": 1.0,
+    "f1-score": 0.9943404440574662,
+    "support": 2284.0
+  },
+  "Phishing": {
+    "precision": 1.0,
+    "recall": 0.9787581699346405,
+    "f1-score": 0.9892650701899257,
+    "support": 1224.0
+  },
+  "accuracy": 0.992588369441277,
+  "macro avg": {
+    "precision": 0.9943722943722944,
+    "recall": 0.9893790849673203,
+    "f1-score": 0.991802757123696,
+    "support": 3508.0
+  },
+  "weighted avg": {
+    "precision": 0.9926717903912887,
+    "recall": 0.992588369441277,
+    "f1-score": 0.9925695610432502,
+    "support": 3508.0
+  }
+}
